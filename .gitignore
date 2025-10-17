@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model checkpoints and results
+source/unseen_DPall_results/
+*.pt
+*.checkpoint
+
+# Log files
+*.log
+
+# Data directories (keep only zip files)
+data/data/
+data/folds/
+
+# Exclude specific directories and files
+multigpu_test/
+README.md
